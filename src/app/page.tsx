@@ -70,7 +70,7 @@ export default async function Home() {
                 </div>
               </div>
               <div className="ml-5">
-                <h3 className="text-base font-bold text-gray-900">Track Services \u0026 Sales</h3>
+                <h3 className="text-base font-bold text-gray-900">Track Services &amp; Sales</h3>
                 <p className="mt-1 text-sm text-gray-500 font-medium leading-relaxed">
                   Manage services, POS, and sales in one place.
                 </p>
@@ -85,7 +85,7 @@ export default async function Home() {
                 </div>
               </div>
               <div className="ml-5">
-                <h3 className="text-base font-bold text-gray-900">Reports \u0026 Insights</h3>
+                <h3 className="text-base font-bold text-gray-900">Reports &amp; Insights</h3>
                 <p className="mt-1 text-sm text-gray-500 font-medium leading-relaxed">
                   Get real-time insights and grow your business.
                 </p>
